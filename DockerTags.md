@@ -19,7 +19,16 @@ The following table shows the relationship between the **Tag** name, **Docker** 
       <td colspan=4>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>edge</b></td>
+      <td><b>latest</b></td>
+      <td>1.0.0</td>
+      <td>oxygen-3a</td>
+      <td>0.1.4</td>
+    </tr>
+    <tr>
+      <td colspan=4>&nbsp;</td>
+    </tr>
+    <tr>
+      <td><b>1.0.0</b></td>
       <td>1.0.0</td>
       <td>oxygen-3a</td>
       <td>0.1.4</td>
