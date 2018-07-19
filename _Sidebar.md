@@ -1,11 +1,11 @@
-[Home](https://github.com/ewsdocker/debian-gimp/wiki)  
+[Home](https://github.com/ewsdocker/debian-eclipse-cpp/wiki)  
 ____  
-[Quick Start](https://github.com/ewsdocker/debian-gimp/wiki/QuickStart)  
-[Command Line Interface](https://github.com/ewsdocker/debian-gimp/wiki/CommandLineInterface)  
-[Docker Tags](https://github.com/ewsdocker/debian-gimp/wiki/DockerTags)  
+[Quick Start](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/QuickStart)  
+[Command Line Interface](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/CommandLineInterface)  
+[Docker Tags](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/DockerTags)  
 ____  
-[GitHub Source](https://github.com/ewsdocker/debian-gimp)  
-[Docker Image](https://hub.docker.com/r/ewsdocker/debian-gimp/)  
+[GitHub Source](https://github.com/ewsdocker/debian-eclipse-cpp)  
+[Docker Image](https://hub.docker.com/r/ewsdocker/debian-eclipse-cpp/)  
 ____  
-[GPL v. 3 License](https://github.com/ewsdocker/debian-gimp/wiki/License)  
+[GPL v. 3 License](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/License)  
 
