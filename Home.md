@@ -31,7 +31,12 @@ ____
       <td colspan=3>&nbsp;</td>
     </tr>
     <tr>
-      <td><b>edge</b></td>
+      <td><b>latest</b></td>
+      <td>1.0.0</td>
+      <td>1.0.0</td>
+    </tr>
+    <tr>
+      <td><b>1.0.0</b></td>
       <td>1.0.0</td>
       <td>1.0.0</td>
     </tr>
