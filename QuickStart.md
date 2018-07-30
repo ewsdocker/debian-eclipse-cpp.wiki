@@ -1,89 +1,247 @@
-## Quick Start
+### Quick Start
 
-The information on this page has been tailored to get the **ewsdocker/debian-eclipse-cpp** container built as simply as possible.  
-
-____  
-
-### Downloading ewsdocker/debian-eclipse-cpp (optional)
-
-<ul>  
-
-Although downloading the **ewsdocer/debian-eclipse-cpp** docker _image_ to the local docker _host_ is not required (it will be loaded automatically on the first run), it can be useful to pre-load the docker _image_ so there is no waiting when the need for the docker _container_ arises.  
-
-    docker pull ewsdocker/debian-eclipse-cpp
-
-will download the **latest** version to the docker _host_.  The following command
-
-    docker pull ewsdocker/debian-eclipse-cpp:1.0.0  
-
-will download the **1.0.0** version of the docker _image_, and the command  
-  
-      docker pull ewsdocker/debian-eclipse-cpp:edge  
-  
-will download the **edge** version to the docker _host_.  
-
-</ul>  
+The information on this page has been designed to get the **ewsdocker/debian-eclipse-cpp** container built as quickly as possible.  
 
 ____  
+**Installing ewsdocker/debian-eclipse-cpp**  
 
-#### Installing ewsdocker/debian-eclipse-cpp  
-<ul>  
-The following <b>Docker</b> command will install <b>ewsdocker/debian-eclipse-cpp</b> and setup the host interface structures.  This procedure needs to be performed <i>once</i> for each release of <b>ewsdocker/debian-eclipse-cpp</b>.
+The following scripts will download the the selected **ewsdocker/debian-eclipse-cpp** image, create a container, setup and populate the directory structures, create the run-time scripts, and install the application's desktop file(s).  
 
+The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
+
+<dl>
+ <dt>ewsdocker/debian-eclipse-cpp:photon-9.5.0</dt><dd>
+  
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-cpp:/root \
-               --name=debian-eclipse-cpp-1.0.0 \
-           ewsdocker/debian-eclipse-cpp:1.0.0 lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-photon-9.5.0:/root \
+               --name=debian-eclipse-cpp-photon-9.5.0 \
+           ewsdocker/debian-eclipse-cpp:photon-9.5.0 lms-setup  
 
+  </dd>
+ </dt>
+ <dt>ewsdocker/debian-eclipse-cpp:oxygen-9.5.0</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-oxygen-9.5.0:/root \
+               --name=debian-eclipse-cpp-oxygen-9.5.0 \
+           ewsdocker/debian-eclipse-cpp:oxygen-9.5.0 lms-setup  
+
+  </dd>
+ </dt>
+</dl>
+
+Assuming the values shown above, the following table shows the mapping of the <i>docker host directories</i> to the corresponding <i>container volumes</i>:
+
+<ul>
+<table>
+ <thead>
+  <tr>
+   <th>Container Volume</th>
+   <th>Docker Host Directory</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>/userbin</td>
+   <td>~/bin</td>
+  </tr>
+  <tr>
+   <td>/usrlocal</td>
+   <td>~/.local</td>
+  </tr>
+  <tr>
+   <td>/conf</td>
+   <td>~/.config/docker</td>
+  </tr>
+  <tr>
+   <td>/root<br>&nbsp;</td>
+   <td>~/.config/docker/debian-eclipse-cpp-photon-9.5.0 or<br>
+       ~/.config/docker/debian-eclipse-cpp-oxygen-9.5.0
+  </tr>
+ </tbody>
+</table>
+</ul>
+The following table shows the setting of container value(s):  
+<ul>
+<table>
+ <thead>
+  <tr>
+   <th>Container Variable</th>
+   <th>Suggested value</th>
+  </tr>
+ </thead>
+ <tbody>
+  <tr>
+   <td>LMS_BASE</td>
+   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+  </tr>
+ </tbody>
+</table>
 </ul>  
 
 ____  
 
-#### Starting the ewsdocker/debian-eclipse-cpp container  
+**Running the installed scripts**
 
-Following the installation, an application desktop file will be installed in the <b>~/.local/share/applications</b> folder on the docker host, and a link to execute the <b>Docker</b> run statement in the <i>Programming</i> or <i>Other</i> desktop menu catagory.  
+After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
+<ol>
+ <li>the executable scripts have been copied to <b>~/bin</b>;</li>
+ <li>the application desktop file(s) have been copied to <b>~/.local/share/applications</b>, and are availablie in any <i>task bar</i> menu;</li>
+ <li>the associated <b>debian-eclipse-cpp-"branch"-"version"</b> executable script (shown below) will be found in <b>~/.local/bin</b>, and <i>should</i> be customized with proper local volume names;</li>
+</ol> 
 
-Also, the container can be started manually by running the <b>debian-eclipse-cpp docker run</b> file (<i>debian-eclipse-cpp-1.0.0</i>) in the <b>~/.local/bin</b> folder:  
+____  
 
-    ~/.local/bin/debian-eclipse-cpp-1.0.0  
+**Executable scripts**  
 
-The file contains a <b>bash</b> command script:  
+
+<dl>
+ <dt>ewsdocker/debian-eclipse-cpp:photon-9.5.0</dt><dd>
+  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-photon-9.5.0:/root \
+               --name=debian-eclipse-cpp-photon-9.5.0 \
+          ewsdocker/debian-eclipse-cpp:photon-9.5.0  
+
+  </dd>
+ </dt>
+ <dt>ewsdocker/debian-eclipse-cpp:oxygen-9.5.0</dt><dd>
+  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-oxygen-9.5.0:/root \
+               --name=debian-eclipse-cpp-oxygen-9.5.0 \
+           ewsdocker/debian-eclipse-cpp:oxygen-9.5.0  
+
+  </dd>
+</dl>
+
+____  
+<a name="mapping"></a>  
+
+**Mapping docker host resources to the docker container**  
+
+The following is a list of exposed volumes and the intended use.  
+
+Be aware that any **Docker host directory** or **Docker volume** can be mapped to an arbitrary **Docker container directory** in the **docker run** command... this can have disasterous results if mapping overlays a container system directory.  
+
+If a listed **Docker container** volume is not provided, it will default to an internal **Docker container** directory, and will not be persisted between <b>docker run</b> commands.  
+
+<ul>
+<table>
+ <tbody>
+  <tr>
+    <td><b>/workspace</b></td>
+    <td>
+      Maps the <b>/workspace</b> directory on the docker <i>container</i> to the user-defined <b>workspace</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/workspace:/workspace</b>
+      <br><br>
+      will map the <b>/workspace</b> directory on the docker <i>container</i> to the user's <b>~/workspace</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+  <tr><td colspan=2>&nbsp;</td></tr>
+  <tr>
+    <td ><b>/userbin</b></td>
+    <td>
+      Maps the <b>/userbin</b> directory on the docker <i>container</i> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v ${HOME}/bin:/userbin</b>
+      <br><br>
+      will map the <b>/userbin</b> directory on the docker <i>container</i> to the user's <b>~/bin</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+  <tr><td colspan=2>&nbsp;</td></tr>
+  <tr>
+    <td ><b>/library</b></td>
+    <td>
+      A user-defined directory that maps the <b>/library</b> directory on the docker <i>container</i> to a directory on the docker <i>host<i>.
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /usr/local/share/library:/library</b>
+      <br><br>
+      will map the <b>/library</b> directory on the docker <i>container</i> to the <b>/usr/local/share/library</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+  <tr><td colspan=2>&nbsp;</td></tr>
+  <tr>
+    <td ><b>/source</b></td>
+    <td>
+      A user-defined directory that maps the <b>/source</b> directory on the docker <i>container</i> to a directory on the docker <i>host</i>.<br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan=2>
+      For example,
+      <br><br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<b>-v /media/dev-2018/ewsdocker:/source</b>
+      <br><br>
+      will map the <b>/source</b> dirctory on the docker <i>container</i> to the <b>/media/dev-2018/ewsdocker</b> directory on the docker <i>host</i>.
+    </td>
+  </tr>
+ </tbody>
+</table>  
+</ul>  
+
+____  
+**Persistence**  
+
+In order to persist the Eclipse application state, a location on the docker _host_ must be provided to store the necessary information.  This can be accomplished with the following volume option in the run command:
+
+    -v ${HOME}/.config/docker/debian-eclipse-cpp-"branch"-"version":/root  
+
+Since the information is stored in the docker _container_ **/root** directory, this statement maps the user's **~/.config/docker/debian-eclipse-cpp-"branch"-"version"** docker _host_ directory to the **/root** directory in the docker _container_.  
+____  
+**Timestamps**  
+
+It is important to keep the time and date on docker _host_ files that have been created and/or modified by the docker _containter_ synchronized with the docker _host_'s settings. This can be accomplished as follows:
+
+    -v /etc/localtime:/etc/localtime:ro  
+
+____  
+**About the X11 Server / GUI Stack**  
+
+The **ewsdocker/debian-eclipse-cpp** image is built on the [ewsdocker/debian-openjre](https://github.com/ewsdocker/debian-openjre/wiki) docker image, which is built on the [ewsdocker/debian-base-gui](https://github.com/ewsdocker/debian-base-gui/wiki) docker image. These two docker images provide the **X11-Server** stack and several **GUI** system elements.  The **X11-Server** stack is configured in the _docker run_ command as follows:
 
     docker run -e DISPLAY=unix${DISPLAY} \
-           -v /tmp/.X11-unix:/tmp/.X11-unix \
-           -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
-           -v /etc/localtime:/etc/localtime:ro \
-           -v ${HOME}/.config/docker/eclipse/cpp:/root \
-           -v /media/dev-2018/git/ewsdocker:/project \
-           -v /media/dev-2018:/source \
-           -v /media/dev-2018/workspace-cpp:/workspace \
-           --name=debian-eclipse-cpp-1.0.0 \
-       ewsdocker/debian-eclipse-cpp:1.0.0  
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
 
-The default location of this file is <b>~/.local/bin/debian-eclipse-cpp-1.0.0</b>. It should be modified to personalize the final volumes: <i>/poject</i>, <i>/workspace</i> and <i>/source</i>.  
-
- ____  
-
-### Displaying the container _version_ information.
-<ul>  
-
-The following command 
-
-    docker run --rm ewsdocker/debian-eclipse-cpp:1.0.0 lms-version  
-
-will display the image build information.  The output should look something like:
-
-    ewsdocker/debian-eclipse-cpp:1.0.0 (eclipse-cpp-oxygen-3a), 2018-07-19 @ 21:33:03
-    ewsdocker/debian-openjre:0.1.4 (debian-base-gui:3.0.9, OpenJDK-8-JRE), 2018-07-14 @ 19:28:32
-    ewsdocker/debian-base-gui:3.0.9 (debian-base:3.0.9), 2018-07-14 @ 19:19:00
-    ewsdocker/debian-base:3.0.9 (debian-9.4), 2018-07-14 @ 19:10:00
-    Debian v. 9.4  
-
-</ul>  
-
+Since these options are _the same for all gui containers_, they should probably be the first options in the docker run command.
 ____  
-[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-cpp/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Command-line Interface](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/CommandLineInterface)  
+
+[Home&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-eclipse-cpp/wiki)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Eclipse for C++](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/Eclipse)  
