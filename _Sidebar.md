@@ -1,7 +1,7 @@
 [Home](https://github.com/ewsdocker/debian-eclipse-cpp/wiki)  
 ____  
 [Quick Start](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/QuickStart)  
-[Command Line Interface](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/CommandLineInterface)  
+[Command-line Interface](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/CommandLineInterface)  
 [Docker Tags](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/DockerTags)  
 ____  
 [GitHub Source](https://github.com/ewsdocker/debian-eclipse-cpp)  

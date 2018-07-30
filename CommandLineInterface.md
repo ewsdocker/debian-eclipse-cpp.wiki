@@ -1,6 +1,6 @@
 ### Command-line Interface
 
-From time-to-time there will be a reason that a command-line interface is required.  Perhaps to add a new C++ module, install/maintain a library, or maybe to test a C++ script outside of the Eclipse IDE environment.
+From time-to-time there will be a reason that a command-line interface is required.  Perhaps to add a new C++ module, install/maintain a library, or maybe to test a C++ script outside of the Eclipse IDE environment.  
 
 ____  
 

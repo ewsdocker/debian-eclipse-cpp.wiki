@@ -23,6 +23,7 @@ ____
 
 **Continue to [Quick Start](https://github.com/ewsdocker/debian-eclipse-cpp/wiki/QuickStart)** to install, customize and run **ewsdocker/debian-eclipse-cpp** !
 ____  
+
 **About the size of the image**  
 
 The main design specifications of the <b>ewsdocker</b> desktop application images are:  
