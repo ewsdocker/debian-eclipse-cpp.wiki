@@ -50,34 +50,40 @@ ____
 <table>
   <thead>
     <tr>
-      <th>Branch</th>
-      <th>Label</th>
-      <th>Tag</th>
-      <th>Version</th>
-      <th>Eclipse</th>
-      <th>debian</th>
+      <th>Git Branch</th>
+      <th>Eclipse IDE</th>
+      <th>Git Tag</th>
+      <th>Docker Tag</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>photon</b></td>
-      <td>photon-9.5.0</td>
-      <td>photon-9.5.0</td>
-      <td>9.5.0</td>
       <td>Photon R</td>
-      <td>9.5</td>
+      <td>9.5.1</td>
+      <td><b>photon-edge</b></td>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <td><b>photon</b></td>
+      <td>Photon R</td>
+      <td>9.5.0</td>
+      <td><b>photon-9.5.0</b></td>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <td><b>oxygen</b></td>
-      <td>oxygen-9.5.0</td>
-      <td>oxygen-9.5.0</td>
-      <td>9.5.0</td>
       <td>Oxygen 3a</td>
-      <td>9.5</td>
+      <td>9.5.1</td>
+      <td><b>oxygen-edge</b></td>
     </tr>
-    <tr><th colspan=6>&nbsp;</th></tr>
+    <tr>
+      <td><b>oxygen</b></td>
+      <td>Oxygen 3a</td>
+      <td>9.5.0</td>
+      <td><b>oxygen-9.5.0</b></td>
+    </tr>
+    <tr><th colspan=4>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  
