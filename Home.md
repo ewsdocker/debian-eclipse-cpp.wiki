@@ -47,7 +47,7 @@ ____
 **Current Release Versions.** 
  
 <ul>
-<table>
+<table border=1>
   <thead>
     <tr>
       <th>Branch</th>
@@ -61,21 +61,53 @@ ____
   <tbody>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>photon-9.5.0</td>
-      <td>photon-9.5.0</td>
-      <td>9.5.0</td>
-      <td>Photon R</td>
-      <td>9.5</td>
+      <th><b>photon</b></th>
+      <th>photon-edge</th>
+      <th>photon-9.5.2</th>
+      <th>9.5.2</th>
+      <th>Photon R</th>
+      <th>9.5</th>
+    </tr>
+    <tr>
+      <th><b>photon</b></th>
+      <th>photon-9.5.1</th>
+      <th>photon-9.5.1</th>
+      <th>9.5.1</th>
+      <th>Photon R</th>
+      <th>9.5</th>
+    </tr>
+    <tr>
+      <th><b>photon</b></th>
+      <th>photon-9.5.0</th>
+      <th>photon-9.5.0</th>
+      <th>9.5.0</th>
+      <th>Photon R</th>
+      <th>9.5</th>
     </tr>
     <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>oxygen-9.5.0</td>
-      <td>oxygen-9.5.0</td>
-      <td>9.5.0</td>
-      <td>Oxygen 3a</td>
-      <td>9.5</td>
+      <th><b>oxygen</b></th>
+      <th>oxygen-edge</th>
+      <th>oxygen-9.5.2</th>
+      <th>9.5.1</th>
+      <th>Oxygen 3a</th>
+      <th>9.5</th>
+    </tr>
+    <tr>
+      <th><b>oxygen</b></th>
+      <th>oxygen-9.5.1</th>
+      <th>oxygen-9.5.1</th>
+      <th>9.5.1</th>
+      <th>Oxygen 3a</th>
+      <th>9.5</th>
+    </tr>
+    <tr>
+      <th><b>oxygen</b></th>
+      <th>oxygen-9.5.0</th>
+      <th>oxygen-9.5.0</th>
+      <th>9.5.0</th>
+      <th>Oxygen 3a</th>
+      <th>9.5</th>
     </tr>
     <tr><th colspan=6>&nbsp;</th></tr>
   </tbody>
