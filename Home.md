@@ -1,6 +1,6 @@
-### ewsdocker/debian-eclipse-cpp
+### ewsdocker/debian-eclipse-cpp:9.5.1
 
-**Eclipse IDE with C++ Development Tools (CDT) in a Debian image.**  
+**Eclipse Oxygen/Photon IDE with C++ Development Tools (CDT) in a Debian image.**  
 
 Now with support for
 + **Eclipse Photon R** 
@@ -50,66 +50,59 @@ ____
 <table border=1>
   <thead>
     <tr>
-      <th>Branch</th>
-      <th>Label</th>
-      <th>Tag</th>
-      <th>Version</th>
-      <th>Eclipse</th>
-      <th>debian</th>
+      <th>Docker Tag</th>
+      <th>Git Branch</th>
+      <th>Git Version</th>
+      <th>Eclipse Version</th>
+      <th>debian-openjre</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th><b>photon</b></th>
       <th>photon-edge</th>
-      <th>photon-9.5.2</th>
+      <th><b>photon</b></th>
       <th>9.5.2</th>
       <th>Photon R</th>
-      <th>9.5</th>
+      <th>10-jre-9.5.4</th>
     </tr>
     <tr>
+      <th>photon-9.5.1</th>
       <th><b>photon</b></th>
-      <th>photon-9.5.1</th>
-      <th>photon-9.5.1</th>
       <th>9.5.1</th>
       <th>Photon R</th>
-      <th>9.5</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
+      <th>photon-9.5.0</th>
       <th><b>photon</b></th>
-      <th>photon-9.5.0</th>
-      <th>photon-9.5.0</th>
       <th>9.5.0</th>
       <th>Photon R</th>
-      <th>9.5</th>
+      <th>9.5.2</th>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th><b>oxygen</b></th>
       <th>oxygen-edge</th>
-      <th>oxygen-9.5.2</th>
+      <th><b>oxygen</b></th>
       <th>9.5.1</th>
       <th>Oxygen 3a</th>
-      <th>9.5</th>
+      <th>10-jre-9.5.4</th>
     </tr>
     <tr>
+      <th>oxygen-9.5.1</th>
       <th><b>oxygen</b></th>
-      <th>oxygen-9.5.1</th>
-      <th>oxygen-9.5.1</th>
       <th>9.5.1</th>
       <th>Oxygen 3a</th>
-      <th>9.5</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
+      <th>oxygen-9.5.0</th>
       <th><b>oxygen</b></th>
-      <th>oxygen-9.5.0</th>
-      <th>oxygen-9.5.0</th>
       <th>9.5.0</th>
       <th>Oxygen 3a</th>
-      <th>9.5</th>
+      <th>9.5.2</th>
     </tr>
-    <tr><th colspan=6>&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  

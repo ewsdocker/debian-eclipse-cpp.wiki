@@ -1,74 +1,65 @@
 ### Docker Tags
 ____
 
-The following table shows the relationship between the **Git Branch** name,  **Release Label** name, **Docker Tag** name, **Git Version**, **Eclipse IDE** version and **openjre** version:  
-
-The following table shows the relationship between the **Tag** name, **Docker** version, **Eclipse CPP** version, **debian-openjre** version:  
+The following table shows the relationship between the **Docker Tag**, **Git Branch** name,  **Git Version**, **Eclipse IDE** version and **debian-openjre** version:  
 
 <ul>
-<table>
+<table border=1>
   <thead>
     <tr>
-      <th>Branch</th>
-      <th>Label</th>
-      <th>Tag</th>
-      <th>Version</th>
-      <th>Eclipse</th>
-      <th>openjre</th>
+      <th>Docker Tag</th>
+      <th>Git Branch</th>
+      <th>Git Version</th>
+      <th>Eclipse Version</th>
+      <th>debian-openjre</th>
     </tr>
   </thead>
   <tbody>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>photon-edge</td>
-      <td>photon-9.5.2</td>
-      <td>9.5.2</td>
-      <td>Photon R</td>
-      <td>9.5.3</td>
+      <th>photon-edge</th>
+      <th><b>photon</b></th>
+      <th>9.5.2</th>
+      <th>Photon R</th>
+      <th>10-jre-9.5.4</th>
     </tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>photon-9.5.1</td>
-      <td>photon-9.5.1</td>
-      <td>9.5.1</td>
-      <td>Photon R</td>
-      <td>9.5.3</td>
+      <th>photon-9.5.1</th>
+      <th><b>photon</b></th>
+      <th>9.5.1</th>
+      <th>Photon R</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
-      <td><b>photon</b></td>
-      <td>photon-9.5.0</td>
-      <td>photon-9.5.0</td>
-      <td>9.5.0</td>
-      <td>Photon R</td>
-      <td>9.5.2</td>
+      <th>photon-9.5.0</th>
+      <th><b>photon</b></th>
+      <th>9.5.0</th>
+      <th>Photon R</th>
+      <th>9.5.2</th>
     </tr>
-    <tr><th colspan=6>&nbsp;&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>oxygen-edge</td>
-      <td>oxygen-9.5.2</td>
-      <td>9.5.2</td>
-      <td>Oxygen 3a</td>
-      <td>9.5.3</td>
+      <th>oxygen-edge</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.1</th>
+      <th>Oxygen 3a</th>
+      <th>10-jre-9.5.4</th>
     </tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>oxygen-9.5.1</td>
-      <td>oxygen-9.5.1</td>
-      <td>9.5.1</td>
-      <td>Oxygen 3a</td>
-      <td>9.5.3</td>
+      <th>oxygen-9.5.1</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.1</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.3</th>
     </tr>
     <tr>
-      <td><b>oxygen</b></td>
-      <td>oxygen-9.5.0</td>
-      <td>oxygen-9.5.0</td>
-      <td>9.5.0</td>
-      <td>Oxygen 3a</td>
-      <td>9.5.2</td>
+      <th>oxygen-9.5.0</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.0</th>
+      <th>Oxygen 3a</th>
+      <th>9.5.2</th>
     </tr>
-    <tr><th colspan=6>&nbsp;</th></tr>
+    <tr><th colspan=5>&nbsp;</th></tr>
   </tbody>
 </table>  
 </ul>  
