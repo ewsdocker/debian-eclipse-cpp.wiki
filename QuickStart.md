@@ -96,7 +96,7 @@ After running the above command script, and using the settings indicated, the do
 <ol>
  <li>the executable scripts have been copied to <b>~/bin</b>;</li>
  <li>the application desktop file(s) have been copied to <b>~/.local/share/applications</b>, and are availablie in any <i>task bar</i> menu;</li>
- <li>the associated <b>debian-eclipse-cpp-"branch"-"version"</b> executable script (shown below) will be found in <b>~/.local/bin</b>, and <i>should</i> be customized with proper local volume names;</li>
+ <li>the associated <b>debian-eclipse-cpp-"version"-"branch"</b> executable script (shown below) will be found in <b>~/.local/bin</b>, and <i>should</i> be customized with proper local volume names;</li>
 </ol> 
 
 ____  
