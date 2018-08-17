@@ -1,4 +1,4 @@
-### ewsdocker/debian-eclipse-cpp:9.5.1
+### ewsdocker/debian-eclipse-cpp:9.5.2
 
 **Eclipse Oxygen/Photon IDE with C++ Development Tools (CDT) in a Debian image.**  
 
