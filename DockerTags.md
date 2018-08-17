@@ -17,7 +17,14 @@ The following table shows the relationship between the **Docker Tag**, **Git Bra
   <tbody>
     <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th>photon-edge</th>
+      <th>edge-photon</th>
+      <th><b>photon</b></th>
+      <th>9.5.3</th>
+      <th>Photon R</th>
+      <th>10-jre-9.5.4</th>
+    </tr>
+    <tr>
+      <th>9.5.2-photon</th>
       <th><b>photon</b></th>
       <th>9.5.2</th>
       <th>Photon R</th>
@@ -39,9 +46,16 @@ The following table shows the relationship between the **Docker Tag**, **Git Bra
     </tr>
     <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th>oxygen-edge</th>
+      <th>edge-oxygen</th>
       <th><b>oxygen</b></th>
-      <th>9.5.1</th>
+      <th>9.5.3</th>
+      <th>Oxygen 3a</th>
+      <th>10-jre-9.5.4</th>
+    </tr>
+    <tr>
+      <th>9.5.2-oxygen</th>
+      <th><b>oxygen</b></th>
+      <th>9.5.2</th>
       <th>Oxygen 3a</th>
       <th>10-jre-9.5.4</th>
     </tr>
