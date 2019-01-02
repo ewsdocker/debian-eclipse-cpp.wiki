@@ -1,4 +1,4 @@
-### ewsdocker/debian-eclipse-cpp:9.5.2
+### ewsdocker/debian-eclipse-cpp:9.6.0
 
 **Eclipse Oxygen/Photon IDE with C++ Development Tools (CDT) in a Debian image.**  
 
@@ -60,33 +60,33 @@ ____
   <tbody>
     <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th>edge-photon</th>
+      <th>9.6.0</th>
       <th><b>photon</b></th>
-      <th>9.5.3</th>
+      <th>9.6.0</th>
       <th>Photon R</th>
-      <th>10-jre-9.5.4</th>
+      <th>9.6.0-gtk3</th>
     </tr>
     <tr>
-      <th>9.5.2-photon</th>
-      <th><b>photon</b></th>
-      <th>9.5.2</th>
-      <th>Photon R</th>
-      <th>10-jre-9.5.4</th>
+      <th>&nbsp;9.6.0-oxygen&nbsp;</th>
+      <th>&nbsp;<b>oxygen</b>&nbsp;</th>
+      <th>9.6.0</th>
+      <th>Oxygen 3a</th>
+      <th>9.6.0-gtk3</th>
     </tr>
     <tr><th colspan=5>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th>edge-oxygen</th>
-      <th><b>oxygen</b></th>
-      <th>9.5.3</th>
-      <th>Oxygen 3a</th>
-      <th>10-jre-9.5.4</th>
+      <th>edge</th>
+      <th><b>photon</b></th>
+      <th>9.6.1</th>
+      <th>Photon R</th>
+      <th>&nbsp;9.6.0-gtk3&nbsp;</th>
     </tr>
     <tr>
-      <th>9.5.2-oxygen</th>
+      <th>&nbsp;edge-oxygen&nbsp;</th>
       <th><b>oxygen</b></th>
-      <th>9.5.2</th>
+      <th>&nbsp;9.6.1-oxygen&nbsp;</th>
       <th>Oxygen 3a</th>
-      <th>10-jre-9.5.4</th>
+      <th>9.6.0-gtk3</th>
     </tr>
     <tr><th colspan=5>&nbsp;</th></tr>
   </tbody>

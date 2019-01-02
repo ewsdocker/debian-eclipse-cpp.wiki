@@ -11,29 +11,29 @@ The following scripts will download the the selected **ewsdocker/debian-eclipse-
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
- <dt>ewsdocker/debian-eclipse-cpp:9.5.2-photon</dt><dd>
+ <dt>ewsdocker/debian-eclipse-cpp:9.6.0</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.5.2-photon:/root \
-               --name=debian-eclipse-cpp-9.5.2-photon \
-           ewsdocker/debian-eclipse-cpp:9.5.2-photon lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.6.0:/root \
+               --name=debian-eclipse-cpp-9.6.0 \
+           ewsdocker/debian-eclipse-cpp:9.6.0 lms-setup  
 
   </dd>
  </dt>
- <dt>ewsdocker/debian-eclipse-cpp:9.5.2-oxygen</dt><dd>
+ <dt>ewsdocker/debian-eclipse-cpp:9.6.0-oxygen</dt><dd>
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.5.2-oxygen:/root \
-               --name=debian-eclipse-cpp-9.5.2-oxygen \
-           ewsdocker/debian-eclipse-cpp:9.5.2-oxygen lms-setup  
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.6.0-oxygen:/root \
+               --name=debian-eclipse-cpp-9.6.0-oxygen \
+           ewsdocker/debian-eclipse-cpp:9.6.0-oxygen lms-setup  
 
   </dd>
  </dt>
@@ -64,8 +64,8 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root<br>&nbsp;</td>
-   <td>~/.config/docker/debian-eclipse-cpp-9.5.2-photon or<br>
-       ~/.config/docker/debian-eclipse-cpp-9.5.2-oxygen
+   <td>~/.config/docker/debian-eclipse-cpp-9.6.0 or<br>
+       ~/.config/docker/debian-eclipse-cpp-9.6.0-oxygen
   </tr>
  </tbody>
 </table>
@@ -105,7 +105,7 @@ ____
 
 
 <dl>
- <dt>ewsdocker/debian-eclipse-cpp:9.5.2-photon</dt><dd>
+ <dt>ewsdocker/debian-eclipse-cpp:9.6.0</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -114,13 +114,13 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.5.2-photon:/root \
-               --name=debian-eclipse-cpp-9.5.2-photon \
-          ewsdocker/debian-eclipse-cpp:9.5.2-photon  
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.6.0:/root \
+               --name=debian-eclipse-cpp-9.6.0 \
+          ewsdocker/debian-eclipse-cpp:9.6.0  
 
   </dd>
  </dt>
- <dt>ewsdocker/debian-eclipse-cpp:9.5.2-oxygen</dt><dd>
+ <dt>ewsdocker/debian-eclipse-cpp:9.6.0-oxygen</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
                -v /tmp/.X11-unix:/tmp/.X11-unix \
@@ -129,9 +129,9 @@ ____
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/git/ewsdocker:/project \
-               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.5.2-oxygen:/root \
-               --name=debian-eclipse-cpp-9.5.2-oxygen \
-           ewsdocker/debian-eclipse-cpp:9.5.2-oxygen  
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-9.6.0-oxygen:/root \
+               --name=debian-eclipse-cpp-9.6.0-oxygen \
+           ewsdocker/debian-eclipse-cpp:9.6.0-oxygen  
 
   </dd>
 </dl>
