@@ -11,6 +11,19 @@ The following scripts will download the the selected **ewsdocker/debian-eclipse-
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory (refer to <a href="#mapping">Mapping docker host resources to the docker container</a>, below).  
 
 <dl>
+ <dt>ewsdocker/debian-eclipse-cpp:latest</dt><dd>
+  
+    docker run --rm \
+               -v ${HOME}/bin:/userbin \
+               -v ${HOME}/.local:/usrlocal \
+               -e LMS_BASE="${HOME}/.local" \
+               -v ${HOME}/.config/docker:/conf \
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-latest:/root \
+               --name=debian-eclipse-cpp-latest \
+           ewsdocker/debian-eclipse-cpp lms-setup  
+
+  </dd>
+ </dt>
  <dt>ewsdocker/debian-eclipse-cpp:9.6.0</dt><dd>
   
     docker run --rm \
@@ -105,6 +118,21 @@ ____
 
 
 <dl>
+ <dt>ewsdocker/debian-eclipse-cpp:latest</dt><dd>
+  
+    docker run -e DISPLAY=unix${DISPLAY} \
+               -v /tmp/.X11-unix:/tmp/.X11-unix \
+               -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
+               -v /etc/localtime:/etc/localtime:ro \
+               -v ${HOME}/source:/source \
+               -v ${HOME}/workspace:/workspace \
+               -v ${HOME}/git/ewsdocker:/project \
+               -v ${HOME}/.config/docker/debian-eclipse-cpp-latest:/root \
+               --name=debian-eclipse-cpp-latest \
+          ewsdocker/debian-eclipse-cpp  
+
+  </dd>
+ </dt>
  <dt>ewsdocker/debian-eclipse-cpp:9.6.0</dt><dd>
   
     docker run -e DISPLAY=unix${DISPLAY} \
